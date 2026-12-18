@@ -86,8 +86,8 @@ h1, h2, h3, p { margin-top: 0; }
 .hero-proof { display: flex; align-items: center; gap: 9px; margin-top: 25px; color: #71809a; font-size: 11px; }
 .hero-proof i { padding-inline: 3px; font-style: normal; color: #a1acc0; }
 .proof-icon { display: grid; width: 20px; height: 20px; place-items: center; border-radius: 50%; color: #087a6c; background: #d9f8f4; }
-.hero-art { min-height: 478px; position: relative; display: grid; place-items: center; }
-.learning-art { z-index: 1; position: relative; width: 112%; max-width: 640px; height: auto; mix-blend-mode: multiply; filter: saturate(.98); animation: float-in 1s cubic-bezier(.2,.8,.2,1) both; }
+.hero-art { min-height: 478px; position: relative; overflow: hidden; display: grid; place-items: center; border: 1px solid rgb(255 255 255 / 10%); border-radius: 28px; background: var(--navy); box-shadow: 0 25px 65px rgb(25 39 91 / 12%); }
+.learning-art { z-index: 1; position: relative; width: 100%; max-width: 640px; height: auto; mix-blend-mode: normal; filter: saturate(.98); animation: float-in 1s cubic-bezier(.2,.8,.2,1) both; }
 .art-orbit { position: absolute; z-index: 0; border: 1px solid rgb(48 74 240 / 11%); border-radius: 50%; transform: rotate(-24deg); }
 .orbit-one { width: 410px; height: 180px; }
 .orbit-two { width: 510px; height: 250px; transform: rotate(28deg); border-color: rgb(65 215 197 / 19%); }
@@ -193,6 +193,12 @@ h1, h2, h3, p { margin-top: 0; }
   .faq-layout { gap: 50px; }
   .buyer-panel { gap: 28px; padding: 46px 38px; }
   .buyer-side-note { display: none; }
+}
+@media (max-width: 760px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-copy { max-width: 650px; }
+  .hero-art { width: min(100%, 620px); min-height: 390px; margin-inline: auto; }
+  .learning-art { width: 100%; }
 }
 @media (max-width: 640px) {
   .container { width: calc(100% - 40px); }
