@@ -1,27 +1,54 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
+import { HOME_DESCRIPTION, HOME_KEYWORDS, HOME_TITLE, SITE } from '@/lib/site'
 import './globals.css'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://talknowzone.com'),
-  title: 'Talknowzone.com – Premium EdTech & Language Learning Domain for Sale',
-  description: 'Acquire Talknowzone.com, a memorable .COM domain for language learning, EdTech, children’s education, e-learning and AI-powered educational platforms.',
-  alternates: { canonical: 'https://talknowzone.com/' },
+  metadataBase: new URL(SITE.url),
+  title: {
+    default: HOME_TITLE,
+    template: `%s | ${SITE.shortName}`,
+  },
+  description: HOME_DESCRIPTION,
+  applicationName: SITE.name,
+  authors: [{ name: 'Talknowzone.com domain owner', url: `${SITE.url}/about` }],
+  creator: 'Talknowzone.com',
+  publisher: 'Talknowzone.com',
+  category: 'Domain name for sale',
+  keywords: HOME_KEYWORDS,
   openGraph: {
     type: 'website',
-    url: 'https://talknowzone.com/',
-    title: 'Talknowzone.com – Premium EdTech & Language Learning Domain for Sale',
-    description: 'A memorable .COM domain for language learning, EdTech, children’s education, e-learning and AI-powered educational platforms.',
-    siteName: 'Talknowzone.com',
-    images: [{ url: '/talknowzone-learning-world.png', width: 1024, height: 682, alt: 'A connected learning world for the Talknowzone.com domain opportunity' }],
+    url: `${SITE.url}/`,
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
+    siteName: SITE.name,
+    locale: SITE.locale,
+    images: [
+      {
+        url: SITE.image,
+        width: SITE.imageWidth,
+        height: SITE.imageHeight,
+        alt: SITE.imageAlt,
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Talknowzone.com – Premium EdTech & Language Learning Domain for Sale',
-    description: 'A memorable .COM domain for language learning, EdTech and educational technology.',
-    images: ['/talknowzone-learning-world.png'],
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
+    images: [SITE.image],
   },
-  robots: { index: true, follow: true },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
+    },
+  },
 }
 
 export const viewport: Viewport = {

@@ -1,7 +1,12 @@
 import Image from "next/image"
-import { ArrowDown, ArrowRight, ArrowUpRight, AudioLines, BookOpen, BrainCircuit, Check, Globe2, GraduationCap, Lightbulb, Menu, MessageCircle, MessagesSquare, MoveUpRight, Sparkles, Speech, WandSparkles } from "lucide-react"
+import Link from "next/link"
+import { ArrowDown, ArrowRight, ArrowUpRight, AudioLines, BookOpen, BrainCircuit, Check, Globe2, GraduationCap, Lightbulb, MessageCircle, MessagesSquare, MoveUpRight, Sparkles, Speech, WandSparkles } from "lucide-react"
+import { JsonLd } from "@/components/json-ld"
+import { HOME_FAQS } from "@/lib/faq"
+import { INQUIRY_MAILTO, SITE } from "@/lib/site"
+import { homeGraph } from "@/lib/structured-data"
 
-const inquiry = "mailto:abdelali.domains@gmail.com?subject=Talknowzone.com%20Acquisition%20Inquiry&body=Hello%2C%0A%0AI%20am%20interested%20in%20acquiring%20Talknowzone.com.%0A%0APlease%20provide%20further%20information%20about%20its%20availability%20and%20acquisition%20terms.%0A%0ABest%20regards%2C"
+const inquiry = INQUIRY_MAILTO
 
 const useCases = [
   { icon: MessagesSquare, title: "Language learning", text: "Language education, vocabulary practice, pronunciation and conversation apps." },
@@ -19,13 +24,13 @@ const advantages = [
   { icon: Lightbulb, title: "Room to grow", text: "Flexible enough to serve learners, families, educators and businesses." },
 ]
 
-const faqs = [
-  { q: "What is Talknowzone.com?", a: "Talknowzone.com is a .com domain name offered for acquisition, with potential applications in language learning, educational technology, digital communication and interactive education." },
-  { q: "Who could benefit from Talknowzone.com?", a: "EdTech startups, language learning companies, educational gaming businesses, online learning platforms and AI-powered education companies may find the name relevant to their brand." },
-  { q: "Is Talknowzone.com suitable for a language learning app?", a: "The name has a natural connection to conversation, communication and language learning, making it a potential brand for language education applications." },
-  { q: "Could Talknowzone.com be used for children's educational products?", a: "It could be considered for interactive learning applications, educational games and children's digital education platforms." },
-  { q: "Is Talknowzone.com available for purchase?", a: "The domain is offered for sale. Contact the owner directly to confirm current availability and acquisition terms." },
-  { q: "How can I acquire Talknowzone.com?", a: "Contact the domain owner at abdelali.domains@gmail.com to discuss a potential acquisition, terms and the transfer process." },
+const resources = [
+  { href: "/domain-profile", title: "Domain profile", text: "What the words talk, now and zone signal — and the honest limits of the name." },
+  { href: "/applications", title: "Applications in depth", text: "Six detailed directions for a future product, from speaking practice to AI tutors." },
+  { href: "/guides", title: "Naming guides", text: "Original guides on naming an EdTech startup, branding a language app and choosing a domain." },
+  { href: "/glossary", title: "Glossary", text: "Plain definitions of EdTech and domain terms, from CEFR to EPP authorisation codes." },
+  { href: "/about", title: "About the domain", text: "The entity description, target audiences and verified facts in one place." },
+  { href: "/acquisition", title: "Acquisition process", text: "How an inquiry, due diligence and a domain transfer usually work." },
 ]
 
 function BrandMark({ compact = false }: { compact?: boolean }) {
@@ -41,7 +46,7 @@ function InquiryLink({ children, secondary = false, className = "" }: { children
 }
 
 function Header() {
-  return <header className="site-header"><div className="container nav-wrap"><BrandMark /><nav className="desktop-nav" aria-label="Main navigation"><a href="#potential">The potential</a><a href="#buyers">For buyers</a><a href="#faq">FAQ</a></nav><InquiryLink className="nav-cta">Make an inquiry</InquiryLink><a className="mobile-contact" href={inquiry} aria-label="Contact the domain owner"><ArrowUpRight size={20} /></a></div></header>
+  return <header className="site-header"><div className="container nav-wrap"><BrandMark /><nav className="desktop-nav" aria-label="Main navigation"><a href="#potential">The potential</a><a href="#buyers">For buyers</a><a href="#resources">Resources</a><a href="#faq">FAQ</a></nav><InquiryLink className="nav-cta">Make an inquiry</InquiryLink><a className="mobile-contact" href={inquiry} aria-label="Contact the domain owner"><ArrowUpRight size={20} /></a></div></header>
 }
 
 function Hero() {
@@ -61,26 +66,21 @@ function BuyerSection() {
 }
 
 function FaqSection() {
-  return <section className="section faq-section" id="faq"><div className="container faq-layout"><div className="faq-intro"><Eyebrow>Good to know</Eyebrow><h2>Questions,<br /><span>answered.</span></h2><p>Clear details for teams exploring a new name for their next idea.</p><a className="text-link" href={inquiry}>Still curious? Contact the owner <ArrowRight size={16} /></a></div><div className="faq-list">{faqs.map(({ q, a }) => <details className="faq-item" key={q}><summary>{q}<span className="faq-plus" aria-hidden="true" /></summary><p>{a}</p></details>)}</div></div></section>
+  return <section className="section faq-section" id="faq"><div className="container faq-layout"><div className="faq-intro"><Eyebrow>Good to know</Eyebrow><h2>Questions,<br /><span>answered.</span></h2><p>Clear details for teams exploring a new name for their next idea.</p><Link className="text-link" href="/faq">Still curious? Read the full FAQ <ArrowRight size={16} /></Link></div><div className="faq-list">{HOME_FAQS.map(({ q, a }) => <details className="faq-item" key={q}><summary>{q}<span className="faq-plus" aria-hidden="true" /></summary><p>{a}</p></details>)}</div></div></section>
+}
+
+function Resources() {
+  return <section className="section resources" id="resources"><div className="container"><div className="section-heading"><div><Eyebrow>Go deeper</Eyebrow><h2>Naming notes for<br /><span>education builders.</span></h2></div><p>Background reading on EdTech naming, language app branding and domain acquisition — written to help you judge any name, including this one.</p></div><div className="potential-grid">{resources.map((item) => <Link className="info-card" href={item.href} key={item.href}><h3>{item.title}</h3><p>{item.text}</p><span className="info-card-link">Read more <ArrowUpRight size={14} aria-hidden="true" /></span></Link>)}</div></div></section>
 }
 
 function Acquisition() {
-  return <section className="acquisition" id="acquire"><div className="container acquisition-inner"><div className="acquisition-copy"><Eyebrow>Talknowzone.com</Eyebrow><h2>Own a name for<br />what&apos;s next.</h2><p>Interested in a memorable domain for your next EdTech, language learning or educational technology business? Start a direct conversation with the owner.</p><div className="acquisition-actions"><InquiryLink>Start an acquisition inquiry</InquiryLink><a className="email-link" href="mailto:abdelali.domains@gmail.com">abdelali.domains@gmail.com <ArrowUpRight size={14} /></a></div></div><div className="acquisition-seal"><div className="seal-ring"><span>ONE GOOD NAME</span><MessagesSquare size={32} /><span>ENDLESS POSSIBILITIES</span></div></div></div></section>
+  return <section className="acquisition" id="acquire"><div className="container acquisition-inner"><div className="acquisition-copy"><Eyebrow>Talknowzone.com</Eyebrow><h2>Own a name for<br />what&apos;s next.</h2><p>Interested in a memorable domain for your next EdTech, language learning or educational technology business? Start a direct conversation with the owner.</p><div className="acquisition-actions"><InquiryLink>Start an acquisition inquiry</InquiryLink><a className="email-link" href={`mailto:${SITE.email}`}>{SITE.email} <ArrowUpRight size={14} /></a></div></div><div className="acquisition-seal"><div className="seal-ring"><span>ONE GOOD NAME</span><MessagesSquare size={32} /><span>ENDLESS POSSIBILITIES</span></div></div></div></section>
 }
 
 function Footer() {
-  return <footer className="site-footer"><div className="container footer-main"><BrandMark /><p>A premium domain opportunity for the future of learning and communication.</p><div className="footer-contact"><span>Domain acquisition inquiries</span><a href="mailto:abdelali.domains@gmail.com">abdelali.domains@gmail.com <ArrowUpRight size={14} /></a></div></div><div className="container footer-bottom"><span>© {new Date().getFullYear()} Talknowzone.com</span><span>Offered for acquisition by the domain owner.</span><a href="#home">Back to top ↑</a></div></footer>
-}
-
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
-    { "@type": "WebSite", "@id": "https://talknowzone.com/#website", url: "https://talknowzone.com/", name: "Talknowzone.com", description: "Talknowzone.com is a .com domain offered for acquisition, with potential in education and communication technology." },
-    { "@type": "WebPage", "@id": "https://talknowzone.com/#webpage", url: "https://talknowzone.com/", name: "Talknowzone.com – Premium EdTech & Language Learning Domain for Sale", isPartOf: { "@id": "https://talknowzone.com/#website" }, about: { "@type": "Thing", name: "Talknowzone.com domain acquisition opportunity" }, inLanguage: "en" },
-    { "@type": "FAQPage", mainEntity: faqs.map(({ q, a }) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
-  ],
+  return <footer className="site-footer"><div className="container footer-main"><BrandMark /><p>A premium domain opportunity for the future of learning and communication.</p><div className="footer-contact"><span>Domain acquisition inquiries</span><a href={`mailto:${SITE.email}`}>{SITE.email} <ArrowUpRight size={14} /></a></div></div><nav className="container footer-nav" aria-label="Explore Talknowzone.com"><Link href="/about">About the domain</Link><Link href="/domain-profile">Domain profile</Link><Link href="/applications">Applications</Link><Link href="/guides">Guides</Link><Link href="/glossary">Glossary</Link><Link href="/faq">FAQ</Link><Link href="/acquisition">Acquisition</Link></nav><div className="container footer-bottom"><span>© {new Date().getFullYear()} Talknowzone.com</span><span>Offered for acquisition by the domain owner.</span><a href="#home">Back to top ↑</a></div></footer>
 }
 
 export default function TalknowzoneSite() {
-  return <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} /><Header /><main><Hero /><Potential /><WhyDomain /><BuyerSection /><FaqSection /><Acquisition /></main><Footer /></>
+  return <><JsonLd data={homeGraph()} /><a className="skip-link" href="#main">Skip to content</a><Header /><main id="main"><Hero /><Potential /><WhyDomain /><BuyerSection /><FaqSection /><Resources /><Acquisition /></main><Footer /></>
 }
