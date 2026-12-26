@@ -3,7 +3,7 @@ export const SITE = {
   shortName: "Talknowzone",
   domain: "talknowzone.com",
   url: "https://talknowzone.com",
-  email: "abdelali.domains@gmail.com",
+  email: "contact@talknowzone.com",
   inquirySubject: "Talknowzone.com Acquisition Inquiry",
   language: "en",
   locale: "en_US",
@@ -86,7 +86,7 @@ export const VERIFIED_FACTS: { label: string; value: string }[] = [
     value: GEOGRAPHY.summary + ". No country-specific service or targeting is claimed.",
   },
   { label: "Language", value: "English" },
-  { label: "Acquisition contact", value: "abdelali.domains@gmail.com" },
+  { label: "Acquisition contact", value: "contact@talknowzone.com" },
 ]
 
 export const NOT_INCLUDED = [
