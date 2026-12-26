@@ -30,7 +30,7 @@ const availableFaq: Faq = {
 
 const acquireFaq: Faq = {
   q: "How can I acquire Talknowzone.com?",
-  a: "Contact the domain owner at abdelali.domains@gmail.com to discuss a potential acquisition, terms and the transfer process.",
+  a: "Contact the domain owner at contact@talknowzone.com to discuss a potential acquisition, terms and the transfer process.",
 }
 
 const meaningFaq: Faq = {
@@ -65,7 +65,7 @@ const distinctiveFaq: Faq = {
 
 const verifyFaq: Faq = {
   q: "How can I verify information about Talknowzone.com?",
-  a: "This website is the domain owner's own presentation of the name. For anything related to availability, price or transfer, contact the owner directly at abdelali.domains@gmail.com.",
+  a: "This website is the domain owner's own presentation of the name. For anything related to availability, price or transfer, contact the owner directly at contact@talknowzone.com.",
 }
 
 const adultsFaq: Faq = {
