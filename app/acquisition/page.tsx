@@ -14,7 +14,7 @@ import {
 } from "@/components/site-chrome"
 import { ACQUISITION_FAQS } from "@/lib/faq"
 import { pageMetadata } from "@/lib/seo"
-import { NOT_INCLUDED, SITE } from "@/lib/site"
+import { INQUIRY_MAILTO, NOT_INCLUDED, SITE } from "@/lib/site"
 import { SCHEMA_IDS, faqPageNode, pageGraph } from "@/lib/structured-data"
 
 const title = "Acquire Talknowzone.com – Inquiry Process & Terms"
@@ -102,8 +102,8 @@ export default function AcquisitionPage() {
         <div className="page-body">
           <div className="container">
             <AnswerBox question="How do I acquire Talknowzone.com?">
-              Email the domain owner at {SITE.email} with the subject “Talknowzone.com Acquisition
-              Inquiry”. The owner confirms current availability, terms and the transfer method
+              Email the domain owner at {SITE.email} with the subject “{SITE.inquirySubject}”. The
+              owner confirms current availability, terms and the transfer method
               directly. No price is published, and no payment should be sent before terms are agreed
               in writing.
             </AnswerBox>
@@ -168,7 +168,7 @@ export default function AcquisitionPage() {
               <p>
                 <a
                   className="cta cta-primary"
-                  href={`mailto:${SITE.email}?subject=${encodeURIComponent(SITE.inquirySubject)}`}
+                  href={INQUIRY_MAILTO}
                 >
                   Email {SITE.email} <ArrowUpRight size={17} />
                 </a>

@@ -13,7 +13,7 @@ import {
 } from "@/components/site-chrome"
 import { ALL_FAQS, FAQ_GROUPS } from "@/lib/faq"
 import { pageMetadata } from "@/lib/seo"
-import { SITE } from "@/lib/site"
+import { INQUIRY_MAILTO, SITE } from "@/lib/site"
 import { pageGraph, questionNodes } from "@/lib/structured-data"
 
 const title = "Talknowzone.com FAQ – Domain, Suitability & Acquisition"
@@ -109,7 +109,7 @@ export default function FaqPage() {
                 </ul>
                 <p style={{ marginTop: "20px" }}>
                   Question not covered here? Email{" "}
-                  <a href={`mailto:${SITE.email}`} style={{ color: "var(--blue)" }}>
+                  <a href={INQUIRY_MAILTO} style={{ color: "var(--blue)" }}>
                     {SITE.email}
                   </a>
                   .

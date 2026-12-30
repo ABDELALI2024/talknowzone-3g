@@ -7,6 +7,7 @@ import { pageMetadata } from "@/lib/seo"
 import {
   BRAND,
   GEOGRAPHY,
+  INQUIRY_MAILTO,
   NOT_INCLUDED,
   SITE,
   TARGET_AUDIENCES,
@@ -180,7 +181,7 @@ export default function AboutPage() {
                     <dt>{fact.label}</dt>
                     <dd>
                       {fact.value === SITE.email ? (
-                        <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+                        <a href={INQUIRY_MAILTO}>{SITE.email}</a>
                       ) : (
                         fact.value
                       )}
@@ -212,7 +213,7 @@ export default function AboutPage() {
                 proceeds, and the <Link href="/faq">FAQ</Link> answers the most common questions.
               </p>
               <p>
-                <a className="cta cta-primary" href={`mailto:${SITE.email}?subject=Talknowzone.com%20Acquisition%20Inquiry`}>
+                <a className="cta cta-primary" href={INQUIRY_MAILTO}>
                   Email the domain owner <ArrowUpRight size={17} />
                 </a>
               </p>
