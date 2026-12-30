@@ -1,6 +1,7 @@
 import type { ReactNode } from "react"
 import Link from "next/link"
 import { ArrowUpRight, Info, Menu, MessagesSquare } from "lucide-react"
+import { EscrowTrust } from "@/components/escrow-trust"
 import { INQUIRY_MAILTO, SITE } from "@/lib/site"
 
 const PRIMARY_NAV = [
@@ -120,7 +121,7 @@ export function SiteFooter() {
               <span className="footer-note">Domain acquisition inquiries</span>
             </li>
             <li>
-              <a className="footer-email" href={`mailto:${SITE.email}`}>
+              <a className="footer-email" href={INQUIRY_MAILTO}>
                 {SITE.email} <ArrowUpRight size={13} />
               </a>
             </li>
@@ -276,10 +277,11 @@ export function CtaBand({
             <a className="cta cta-primary" href={INQUIRY_MAILTO}>
               Start an acquisition inquiry <ArrowUpRight size={17} />
             </a>
-            <a className="email-link" href={`mailto:${SITE.email}`}>
+            <a className="email-link" href={INQUIRY_MAILTO}>
               {SITE.email} <ArrowUpRight size={14} />
             </a>
           </div>
+          <EscrowTrust />
         </div>
         <div className="acquisition-seal" aria-hidden="true">
           <div className="seal-ring">

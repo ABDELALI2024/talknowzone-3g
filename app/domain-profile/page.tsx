@@ -12,7 +12,7 @@ import {
   SiteHeader,
 } from "@/components/site-chrome"
 import { pageMetadata } from "@/lib/seo"
-import { APPLICATIONS, SITE } from "@/lib/site"
+import { APPLICATIONS, INQUIRY_MAILTO, SITE } from "@/lib/site"
 import { SCHEMA_IDS, pageGraph } from "@/lib/structured-data"
 
 const title = "Talknowzone.com Domain Profile – Meaning & Brand Fit"
@@ -273,7 +273,7 @@ export default function DomainProfilePage() {
                 Talknowzone.com is offered for acquisition directly by its owner. No asking price is
                 published. To confirm current availability, discuss terms or ask about the transfer
                 process, email{" "}
-                <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+                <a href={INQUIRY_MAILTO}>{SITE.email}</a>.
               </p>
               <p>
                 <Link className="cta cta-primary" href="/acquisition">

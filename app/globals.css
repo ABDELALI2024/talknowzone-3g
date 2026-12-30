@@ -86,6 +86,10 @@ h1, h2, h3, p { margin-top: 0; }
 .hero-proof { display: flex; align-items: center; gap: 9px; margin-top: 25px; color: #71809a; font-size: 11px; }
 .hero-proof i { padding-inline: 3px; font-style: normal; color: #a1acc0; }
 .proof-icon { display: grid; width: 20px; height: 20px; place-items: center; border-radius: 50%; color: #087a6c; background: #d9f8f4; }
+.escrow-trust { display: flex; max-width: 440px; align-items: flex-start; gap: 8px; margin: 16px 0 0; color: #4d5c78; font-size: 11px; line-height: 1.55; }
+.escrow-trust svg { flex: 0 0 auto; margin-top: 1px; color: #0f8a72; }
+.hero-actions + .escrow-trust { margin-top: 14px; }
+.escrow-trust + .hero-proof { margin-top: 12px; }
 .hero-art { min-height: 478px; position: relative; overflow: hidden; display: grid; place-items: center; border: 1px solid rgb(255 255 255 / 10%); border-radius: 28px; background: var(--navy); box-shadow: 0 25px 65px rgb(25 39 91 / 12%); }
 .learning-art { z-index: 1; position: relative; width: 100%; max-width: 640px; height: auto; mix-blend-mode: normal; filter: saturate(.98); animation: float-in 1s cubic-bezier(.2,.8,.2,1) both; }
 .art-orbit { position: absolute; z-index: 0; border: 1px solid rgb(48 74 240 / 11%); border-radius: 50%; transform: rotate(-24deg); }

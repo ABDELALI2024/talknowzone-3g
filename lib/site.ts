@@ -4,7 +4,7 @@ export const SITE = {
   domain: "talknowzone.com",
   url: "https://talknowzone.com",
   email: "contact@talknowzone.com",
-  inquirySubject: "Talknowzone.com Acquisition Inquiry",
+  inquirySubject: "Inquiry regarding Talknowzone.com",
   language: "en",
   locale: "en_US",
   image: "/talknowzone-learning-world.png",
@@ -21,7 +21,7 @@ export const HOME_DESCRIPTION =
   "Acquire Talknowzone.com, a memorable .COM domain for language learning, EdTech, children’s education, e-learning and AI-powered educational platforms."
 
 export const INQUIRY_MAILTO = `mailto:${SITE.email}?subject=${encodeURIComponent(SITE.inquirySubject)}&body=${encodeURIComponent(
-  "Hello,\n\nI am interested in acquiring Talknowzone.com.\n\nPlease provide further information about its availability and acquisition terms.\n\nBest regards,",
+  `Hello Abdelali,\n\nI am interested in acquiring ${SITE.name}. Please share your pricing details and the Escrow transfer process.\n\nBest regards,`,
 )}`
 
 export const HOME_KEYWORDS = [
