@@ -34,8 +34,8 @@ const resources = [
   { href: "/acquisition", title: "Acquisition process", text: "How an inquiry, due diligence and a domain transfer usually work." },
 ]
 
-function BrandMark({ compact = false }: { compact?: boolean }) {
-  return <a href="#home" className="brand-mark" aria-label="Talknowzone home"><span className="brand-icon"><MessagesSquare size={19} strokeWidth={2.2} /></span>{!compact && <span>talknowzone<span className="brand-dot">.</span></span>}</a>
+function BrandMark({ compact = false, dot = true }: { compact?: boolean; dot?: boolean }) {
+  return <a href="#home" className="brand-mark" aria-label="Talknowzone home"><span className="brand-icon"><MessagesSquare size={19} strokeWidth={2.2} /></span>{!compact && <span>talknowzone{dot && <span className="brand-dot">.</span>}</span>}</a>
 }
 
 function Eyebrow({ children }: { children: React.ReactNode }) {
@@ -47,7 +47,7 @@ function InquiryLink({ children, secondary = false, className = "" }: { children
 }
 
 function Header() {
-  return <header className="site-header"><div className="container nav-wrap"><BrandMark /><nav className="desktop-nav" aria-label="Main navigation"><a href="#potential">The potential</a><a href="#buyers">For buyers</a><a href="#resources">Resources</a><a href="#faq">FAQ</a></nav><InquiryLink className="nav-cta">Make an inquiry</InquiryLink><a className="mobile-contact" href={inquiry} aria-label="Contact the domain owner"><ArrowUpRight size={20} /></a></div></header>
+  return <header className="site-header"><div className="container nav-wrap"><BrandMark dot={false} /><nav className="desktop-nav" aria-label="Main navigation"><a href="#potential">The potential</a><a href="#buyers">For buyers</a><a href="#resources">Resources</a><a href="#faq">FAQ</a></nav><InquiryLink className="nav-cta">Make an inquiry</InquiryLink><a className="mobile-contact" href={inquiry} aria-label="Contact the domain owner"><ArrowUpRight size={20} /></a></div></header>
 }
 
 function Hero() {

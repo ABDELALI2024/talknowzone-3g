@@ -23,14 +23,14 @@ const MOBILE_NAV = [
   { href: "/acquisition", label: "Acquisition" },
 ]
 
-export function BrandMark() {
+export function BrandMark({ dot = true }: { dot?: boolean }) {
   return (
     <Link href="/" className="brand-mark" aria-label="Talknowzone home">
       <span className="brand-icon">
         <MessagesSquare size={19} strokeWidth={2.2} />
       </span>
       <span>
-        talknowzone<span className="brand-dot">.</span>
+        talknowzone{dot && <span className="brand-dot">.</span>}
       </span>
     </Link>
   )
@@ -40,7 +40,7 @@ export function SiteHeader({ currentPath }: { currentPath?: string }) {
   return (
     <header className="site-header">
       <div className="container nav-wrap">
-        <BrandMark />
+        <BrandMark dot={false} />
         <nav className="desktop-nav inner-nav" aria-label="Main navigation">
           {PRIMARY_NAV.map((item) => (
             <Link
