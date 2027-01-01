@@ -30,7 +30,7 @@ export const metadata: Metadata = pageMetadata({
     "language learning domain name",
     "domain name for education startup",
   ],
-  imageAlt: "A colorful connected learning world representing the Talknowzone.com domain opportunity",
+  imageAlt: "Talknowzone.com domain profile — a premium .com name for language learning and EdTech",
 })
 
 const graph = pageGraph({

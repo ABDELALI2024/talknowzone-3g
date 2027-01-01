@@ -193,7 +193,7 @@ verified official profile, add it to `sameAs` in `lib/structured-data.ts`.
 - [ ] Every page has one `<h1>`, a unique title, meta description and self-referencing canonical.
 - [ ] JSON-LD validates on Google Rich Results Test and validator.schema.org (note: `Product` shows a non-critical missing-price warning because no price is published — do not invent one).
 - [ ] Structured data `@id`s resolve within each page graph; `FAQPage.mainEntity` matches visible Q&A.
-- [ ] Open Graph / Twitter images load (`/talknowzone-learning-world.png`).
+- [ ] Open Graph / Twitter images load (`/og-card.jpg`, 1200×630).
 - [ ] `X-Content-Type-Options`, `Referrer-Policy`, HSTS, `Permissions-Policy` and report-only CSP are present on the production deployment.
 - [ ] Sitemap submitted in Google Search Console and Bing Webmaster Tools.
 - [ ] 404 page returns HTTP 404 and links to key pages.

@@ -379,6 +379,20 @@ h1, h2, h3, p { margin-top: 0; }
 .footer-col .footer-email { display: inline-flex; align-items: center; gap: 4px; color: var(--blue); font-weight: 650; }
 .footer-note { color: #8994a8; font-size: 11px; }
 .footer-bottom-inner { font-size: 11px; }
+.inquiry-composer { max-width: 840px; margin: 22px 0 8px; padding: 26px 28px; border: 1px solid #dbe4fb; border-radius: 22px; background: var(--white); box-shadow: 0 14px 34px rgb(30 45 93 / 6%); }
+.composer-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 18px; }
+.composer-field { display: flex; flex-direction: column; gap: 7px; }
+.composer-field-wide { grid-column: 1 / -1; }
+.composer-label { color: #52617f; font-size: 11px; font-weight: 720; letter-spacing: .9px; line-height: 1.4; text-transform: uppercase; }
+.composer-field input, .composer-field select, .composer-field textarea { width: 100%; min-height: 48px; padding: 11px 14px; border: 1px solid #dbe2ef; border-radius: 12px; background: #fbfcff; color: var(--navy); font: inherit; font-size: 15px; line-height: 1.5; transition: border-color .2s ease, box-shadow .2s ease; }
+.composer-field textarea { min-height: 96px; resize: vertical; }
+.composer-field input::placeholder, .composer-field textarea::placeholder { color: #97a3b9; }
+.composer-field input:focus-visible, .composer-field select:focus-visible, .composer-field textarea:focus-visible { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgb(48 74 240 / 16%); }
+.composer-hint { color: #7b88a0; font-size: 12px; line-height: 1.5; }
+.composer-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 22px; }
+.composer-note { margin: 16px 0 0; color: #7b88a0; font-size: 12.5px; line-height: 1.65; }
+.composer-status { margin: 10px 0 0; color: #1f5a53; font-size: 13px; line-height: 1.65; }
+.composer-status:empty { display: none; }
 @media (max-width: 1040px) {
   .article-layout { grid-template-columns: 190px minmax(0, 1fr); gap: 40px; }
   .inner-nav { gap: 18px; margin-right: 18px; }
@@ -408,4 +422,7 @@ h1, h2, h3, p { margin-top: 0; }
   .footer-bottom-inner { font-size: 10px; }
   .step-item { padding: 16px 16px 16px 52px; }
   .step-item::before { left: 14px; top: 16px; }
+  .inquiry-composer { padding: 20px; border-radius: 18px; }
+  .composer-grid { grid-template-columns: 1fr; }
+  .composer-actions .cta, .composer-actions .copy-email { width: 100%; }
 }
