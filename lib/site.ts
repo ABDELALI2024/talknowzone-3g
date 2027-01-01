@@ -4,35 +4,45 @@ export const SITE = {
   domain: "talknowzone.com",
   url: "https://talknowzone.com",
   email: "contact@talknowzone.com",
-  inquirySubject: "Inquiry regarding Talknowzone.com",
+  inquirySubject: "Talknowzone.com Acquisition Inquiry",
   language: "en",
   locale: "en_US",
   image: "/talknowzone-learning-world.png",
   imageWidth: 1024,
   imageHeight: 682,
   imageAlt: "A colorful connected learning world with speech and education-inspired forms",
-  lastUpdated: "2026-12-24",
+  lastUpdated: "2027-01-01",
 } as const
 
 export const HOME_TITLE =
-  "Talknowzone.com – Premium EdTech & Language Learning Domain for Sale"
+  "Talknowzone.com – AI Language & EdTech .com Domain for Sale"
 
 export const HOME_DESCRIPTION =
-  "Acquire Talknowzone.com, a memorable .COM domain for language learning, EdTech, children’s education, e-learning and AI-powered educational platforms."
+  "Buy Talknowzone.com, a memorable 11-letter .com for AI voice tutors, conversational AI, language learning and KidsTech. EdTech .com domain for sale by owner."
 
-export const INQUIRY_MAILTO = `mailto:${SITE.email}?subject=${encodeURIComponent(SITE.inquirySubject)}&body=${encodeURIComponent(
-  `Hello Abdelali,\n\nI am interested in acquiring ${SITE.name}. Please share your pricing details and the Escrow transfer process.\n\nBest regards,`,
-)}`
+const INQUIRY_BODY = [
+  "Hello,",
+  "",
+  "I am interested in acquiring Talknowzone.com.",
+  "",
+  "Name / Company: ",
+  "Intended Use: ",
+  "Offer (USD): ",
+].join("\n")
+
+export const INQUIRY_MAILTO = `mailto:${SITE.email}?subject=${encodeURIComponent(SITE.inquirySubject)}&body=${encodeURIComponent(INQUIRY_BODY)}`
 
 export const HOME_KEYWORDS = [
+  "buy AI language learning domain",
+  "EdTech .com domain for sale",
+  "voice tutor startup domain name",
+  "conversational AI domain",
+  "KidsTech domain",
   "Talknowzone.com",
   "Talknowzone domain",
   "premium domain for sale",
-  "EdTech domain for sale",
-  "language learning domain",
-  "education technology domain",
+  "AI voice tutor domain",
   "brandable .com domain",
-  ".com domain for acquisition",
 ]
 
 export const BRAND = {
@@ -44,7 +54,7 @@ export const BRAND = {
   brandDescription:
     "Talknowzone.com is a .com domain name offered for acquisition as a brand for learning, language and communication.",
   shortDescription:
-    "Talknowzone.com is a .com domain name offered for acquisition, with potential applications in language learning, EdTech, children’s education, e-learning and AI-powered education.",
+    "Talknowzone.com is a .com domain name offered for acquisition, built for AI voice tutors, conversational AI, language learning and EdTech platforms, KidsTech products and live community voice rooms.",
   entityDescription:
     "Talknowzone.com is a .com domain name offered for acquisition by its owner. It combines the English words 'talk', 'now' and 'zone' to suggest conversation, immediacy and a place for learning. The name is positioned for potential use by language learning, education technology, children’s learning, e-learning, AI education and communication brands. It is a domain name only: no company, products, customers, revenue or technology are included or implied.",
 } as const

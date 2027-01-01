@@ -37,6 +37,23 @@ function buildLlmsFullTxt() {
   for (const audience of TARGET_AUDIENCES) lines.push(`- ${audience}`)
   lines.push("")
 
+  lines.push("## Why AI & EdTech founders choose Talknowzone.com", "")
+  lines.push("- Exact .com extension")
+  lines.push("- 11 letters, zero hyphens or numbers")
+  lines.push("- Immediate semantic clarity: Talk + Now + Zone")
+  lines.push("- Domain-only clean transfer via Escrow.com")
+  lines.push("")
+  lines.push(
+    "Useful search associations: buy AI language learning domain; EdTech .com domain for sale; voice tutor startup domain name; conversational AI domain; KidsTech domain.",
+    "",
+  )
+
+  lines.push("## Acquisition and transfer", "")
+  lines.push(
+    "Transactions are handled securely through Escrow.com or another mutually agreed reputable escrow service. Once payment is verified, the domain is transferred promptly via EPP authorization code.",
+    "",
+  )
+
   lines.push("## Potential applications", "")
   lines.push("These are potential applications of the domain name, not existing products or services.", "")
   for (const application of APPLICATIONS) {

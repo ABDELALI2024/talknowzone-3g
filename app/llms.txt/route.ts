@@ -29,6 +29,7 @@ function buildLlmsTxt() {
   lines.push(`- Entity type: ${BRAND.entityType}`)
   lines.push(`- Industry positioning: ${BRAND.industry}`)
   lines.push("- Name structure: talk + now + zone — three English words, 11 characters before .com, no hyphens or numbers")
+  lines.push("- Best-fit categories: AI voice tutors; language learning & EdTech; KidsTech & speech practice; live community & voice rooms")
   lines.push("- Geographic relevance: Global, English-language audience; no country-specific service is claimed")
   lines.push("- Language: English")
   lines.push("- Status: Offered for acquisition by the domain owner. Availability, price and terms are confirmed directly by the owner.")
@@ -44,6 +45,17 @@ function buildLlmsTxt() {
   lines.push("## What is not included", "")
   for (const item of NOT_INCLUDED) lines.push(`- ${item}`)
   lines.push("")
+
+  lines.push("## Why AI & EdTech founders choose Talknowzone.com", "")
+  lines.push("- Exact .com extension")
+  lines.push("- 11 letters, zero hyphens or numbers")
+  lines.push("- Immediate semantic clarity: Talk + Now + Zone")
+  lines.push("- Domain-only clean transfer via Escrow.com")
+  lines.push("")
+  lines.push(
+    "Useful search associations: buy AI language learning domain; EdTech .com domain for sale; voice tutor startup domain name; conversational AI domain; KidsTech domain.",
+    "",
+  )
 
   lines.push("## Important pages", "")
   lines.push(`- [Home](${SITE.url}/): Overview of the Talknowzone.com domain opportunity`)

@@ -1,6 +1,7 @@
 import type { ReactNode } from "react"
 import Link from "next/link"
 import { ArrowUpRight, Info, Menu, MessagesSquare } from "lucide-react"
+import { CopyEmailButton } from "@/components/copy-email-button"
 import { EscrowTrust } from "@/components/escrow-trust"
 import { INQUIRY_MAILTO, SITE } from "@/lib/site"
 
@@ -130,7 +131,7 @@ export function SiteFooter() {
       </div>
       <div className="container footer-bottom footer-bottom-inner">
         <span>© {new Date().getFullYear()} Talknowzone.com</span>
-        <span>Offered for acquisition by the domain owner.</span>
+        <span>Domain name only — no company, products, or trademark included.</span>
         <Link href="/">Back to home</Link>
       </div>
     </footer>
@@ -257,7 +258,7 @@ export function ArticleLayout({
 export function CtaBand({
   eyebrow = "Talknowzone.com",
   title = "Own a name for what's next.",
-  text = "Interested in a memorable domain for your next EdTech, language learning or educational technology business? Start a direct conversation with the owner.",
+  text = "Interested in a memorable .com for your next AI, language learning or EdTech venture? Start a direct conversation with the owner.",
 }: {
   eyebrow?: string
   title?: string
@@ -277,9 +278,7 @@ export function CtaBand({
             <a className="cta cta-primary" href={INQUIRY_MAILTO}>
               Start an acquisition inquiry <ArrowUpRight size={17} />
             </a>
-            <a className="email-link" href={INQUIRY_MAILTO}>
-              {SITE.email} <ArrowUpRight size={14} />
-            </a>
+            <CopyEmailButton email={SITE.email} />
           </div>
           <EscrowTrust />
         </div>

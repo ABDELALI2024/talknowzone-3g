@@ -5,12 +5,12 @@ export type Faq = {
 
 const whatIsFaq: Faq = {
   q: "What is Talknowzone.com?",
-  a: "Talknowzone.com is a .com domain name offered for acquisition, with potential applications in language learning, educational technology, digital communication and interactive education.",
+  a: "Talknowzone.com is a three-word, 11-character .com domain name offered for acquisition, built for AI voice tutors, conversational AI, language learning and EdTech platforms, KidsTech products and live community voice rooms.",
 }
 
 const whoBenefitsFaq: Faq = {
   q: "Who could benefit from Talknowzone.com?",
-  a: "EdTech startups, language learning companies, educational gaming businesses, online learning platforms and AI-powered education companies may find the name relevant to their brand.",
+  a: "AI voice tutor startups, language learning companies, EdTech and e-learning platforms, KidsTech businesses and live community or voice room apps may find the name relevant to their brand.",
 }
 
 const languageAppFaq: Faq = {
@@ -60,7 +60,7 @@ const englishFaq: Faq = {
 
 const distinctiveFaq: Faq = {
   q: "What makes Talknowzone.com distinctive?",
-  a: "Talknowzone.com joins a speaking verb ('talk'), a time cue ('now') and a place cue ('zone') in a single .com that can be said in three syllables and spelled as three familiar words. Its distinctiveness comes from that combination rather than from an invented or rare word. No claim is made that it is the best or the only domain of its kind; buyers should compare alternatives and complete their own due diligence.",
+  a: "Talknowzone.com joins a speaking verb ('talk'), a time cue ('now') and a place cue ('zone') in a single .com that can be said in three syllables and spelled as three familiar words. Its distinctiveness comes from that combination rather than from an invented or rare word.",
 }
 
 const verifyFaq: Faq = {
@@ -80,7 +80,7 @@ const aiFaq: Faq = {
 
 const usesFaq: Faq = {
   q: "What are the potential applications of Talknowzone.com?",
-  a: "Potential applications include a language learning app, a children's speaking or reading product, an e-learning or tutoring platform, an AI conversation tutor, a language exchange community or an educational game. These are possibilities for a future brand, not products that currently exist.",
+  a: "Potential applications include an AI voice tutor, a language learning or EdTech platform, a KidsTech speech-practice product or a live community and voice rooms app. These are possibilities for a future brand, not products that currently exist.",
 }
 
 const notIncludedFaq: Faq = {
@@ -95,7 +95,7 @@ const priceFaq: Faq = {
 
 const escrowFaq: Faq = {
   q: "Can I use a domain broker or escrow service?",
-  a: "Yes. Buyers and sellers commonly use a recognized domain escrow service or marketplace so that funds are held until the transfer is verified. Ask the owner which transfer method they prefer before agreeing to terms.",
+  a: "Yes. Transactions are handled securely through Escrow.com or another mutually agreed reputable escrow service. Once payment is verified, the domain is transferred promptly via EPP authorization code.",
 }
 
 const websiteIncludedFaq: Faq = {
