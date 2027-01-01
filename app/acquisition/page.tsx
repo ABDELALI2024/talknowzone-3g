@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { ArrowUpRight } from "lucide-react"
 import { JsonLd } from "@/components/json-ld"
+import { InquiryComposer } from "@/components/inquiry-composer"
 import {
   AnswerBox,
   Breadcrumbs,
@@ -155,16 +155,11 @@ export default function AcquisitionPage() {
               <h2 id="contact">Start the conversation</h2>
               <p>
                 Include a short description of what you plan to build and the timeline you have in
-                mind. That helps the owner respond with useful terms.
+                mind. That helps the owner respond with useful terms. Prefer to write it yourself?
+                Email{" "}
+                <a href={INQUIRY_MAILTO}>{SITE.email}</a>.
               </p>
-              <p>
-                <a
-                  className="cta cta-primary"
-                  href={INQUIRY_MAILTO}
-                >
-                  Email {SITE.email} <ArrowUpRight size={17} />
-                </a>
-              </p>
+              <InquiryComposer email={SITE.email} subject={SITE.inquirySubject} />
               <p>
                 Still evaluating the name? Read the{" "}
                 <Link href="/domain-profile">domain profile</Link>, the{" "}

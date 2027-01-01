@@ -25,10 +25,10 @@ export const metadata: Metadata = {
     locale: SITE.locale,
     images: [
       {
-        url: SITE.image,
-        width: SITE.imageWidth,
-        height: SITE.imageHeight,
-        alt: SITE.imageAlt,
+        url: SITE.ogImage,
+        width: SITE.ogImageWidth,
+        height: SITE.ogImageHeight,
+        alt: SITE.ogImageAlt,
       },
     ],
   },
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: HOME_TITLE,
     description: HOME_DESCRIPTION,
-    images: [SITE.image],
+    images: [SITE.ogImage],
   },
   robots: {
     index: true,

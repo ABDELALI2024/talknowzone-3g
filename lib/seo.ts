@@ -24,10 +24,10 @@ export function pageMetadata({
   type = "website",
   publishedTime,
   modifiedTime,
-  imageAlt = SITE.imageAlt,
+  imageAlt = SITE.ogImageAlt,
 }: PageMetadataInput): Metadata {
   const url = absoluteUrl(path)
-  const image = { url: SITE.image, width: SITE.imageWidth, height: SITE.imageHeight, alt: imageAlt }
+  const image = { url: SITE.ogImage, width: SITE.ogImageWidth, height: SITE.ogImageHeight, alt: imageAlt }
 
   const openGraph: NonNullable<Metadata["openGraph"]> =
     type === "article"
@@ -63,7 +63,7 @@ export function pageMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: [SITE.image],
+      images: [SITE.ogImage],
     },
   }
 }

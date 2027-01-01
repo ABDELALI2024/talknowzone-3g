@@ -7,10 +7,15 @@ export const SITE = {
   inquirySubject: "Talknowzone.com Acquisition Inquiry",
   language: "en",
   locale: "en_US",
-  image: "/talknowzone-learning-world.png",
-  imageWidth: 1024,
-  imageHeight: 682,
+  image: "/talknowzone-learning-world.webp",
+  imageWidth: 1248,
+  imageHeight: 832,
   imageAlt: "A colorful connected learning world with speech and education-inspired forms",
+  ogImage: "/og-card.jpg",
+  ogImageWidth: 1200,
+  ogImageHeight: 630,
+  ogImageAlt:
+    "Talknowzone.com — premium .com domain for sale for AI voice tutors, language learning and EdTech",
   lastUpdated: "2027-01-01",
 } as const
 
