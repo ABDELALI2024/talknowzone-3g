@@ -24,7 +24,7 @@ Supporting layers:
 - `lib/seo.ts` — per-page `Metadata` (canonical, Open Graph, Twitter, keywords).
 - `lib/structured-data.ts` — JSON-LD builders (`WebSite`, `WebPage`/`AboutPage`/`CollectionPage`/`FAQPage`, `Brand`, `Product` + `Offer`, `BreadcrumbList`, `Article`, `ItemList`, `DefinedTermSet`).
 - `components/site-chrome.tsx` — shared header, footer, breadcrumbs, answer box, FAQ list, article layout, CTA band.
-- `app/robots.ts`, `app/sitemap.ts`, `app/llms.txt/route.ts`, `app/llms-full.txt/route.ts` — machine-readable files generated from the same data.
+- `app/robots.ts`, `app/sitemap.ts`, `app/llms-full.txt/route.ts`, and the static `public/llms.txt` — machine-readable files.
 
 ### How to update brand facts
 

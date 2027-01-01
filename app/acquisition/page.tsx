@@ -19,7 +19,7 @@ import { SCHEMA_IDS, faqPageNode, pageGraph } from "@/lib/structured-data"
 
 const title = "Acquire Talknowzone.com – Inquiry Process & Terms"
 const description =
-  "How to inquire about acquiring Talknowzone.com: contact the owner, confirm availability and terms, complete your due diligence and transfer the domain safely."
+  "Talknowzone.com is offered for acquisition directly by its owner. Send an inquiry, agree terms, and complete a secure escrow-protected transfer via EPP authorization code."
 
 export const metadata: Metadata = pageMetadata({
   title,
@@ -29,7 +29,9 @@ export const metadata: Metadata = pageMetadata({
     "acquire Talknowzone.com",
     "buy Talknowzone.com",
     "Talknowzone.com acquisition",
-    "how to buy a domain from an owner",
+    "buy AI language learning domain",
+    "EdTech .com domain for sale",
+    "voice tutor startup domain name",
     "domain escrow",
     "domain transfer process",
   ],
@@ -62,27 +64,19 @@ const graph = pageGraph({
 const steps = [
   {
     title: "Send an inquiry",
-    text: "Email the owner with your name, any organisation you represent, what you intend to use the domain for and — if you have one — an offer or budget range.",
+    text: "Email the owner with your name, company if relevant, what you plan to build and — if you have one — an offer or budget range.",
   },
   {
     title: "Confirm availability and terms",
-    text: "The owner confirms whether Talknowzone.com is still available and discusses price, currency and what the acquisition covers.",
+    text: "The owner confirms availability and agrees the price, what the acquisition covers and who covers the escrow fee.",
   },
   {
-    title: "Do your due diligence",
-    text: "Run a trademark clearance search in your markets, review the name’s public registration records (WHOIS / RDAP) and make sure the brand genuinely fits your plans.",
+    title: "Complete secure payment",
+    text: "Payment is handled through Escrow.com or another mutually agreed reputable escrow service, which holds the funds until the transfer is verified.",
   },
   {
-    title: "Agree the terms in writing",
-    text: "Record the price, exactly what is included, who covers transfer or escrow fees, and the expected timeline before any money moves.",
-  },
-  {
-    title: "Use an escrow service for payment",
-    text: "A recognised domain escrow service or marketplace holds the funds until the transfer is verified. Avoid sending payment directly to a seller without protection.",
-  },
-  {
-    title: "Complete the transfer",
-    text: "The owner supplies the authorisation (EPP) code or initiates a registrar push. Confirm you control the domain, then update DNS and contact details. Registrar locks, such as those applied after a recent transfer, can affect timing.",
+    title: "Receive the domain",
+    text: "Once payment is verified, the domain is transferred promptly via EPP authorization code (or a registrar push). Confirm you control the domain, then update DNS.",
   },
 ]
 
@@ -96,25 +90,23 @@ export default function AcquisitionPage() {
         <PageHero
           eyebrow="Acquisition"
           title="How to inquire about Talknowzone.com"
-          lede="The domain is offered for acquisition directly by its owner. No asking price is published and there is no checkout — a short email starts the conversation."
+          lede="Talknowzone.com is offered for acquisition directly by its owner. Email the owner to confirm availability and start a secure, escrow-protected transfer."
         />
 
         <div className="page-body">
           <div className="container">
             <AnswerBox question="How do I acquire Talknowzone.com?">
               Email the domain owner at {SITE.email} with the subject “{SITE.inquirySubject}”. The
-              owner confirms current availability, terms and the transfer method
-              directly. No price is published, and no payment should be sent before terms are agreed
-              in writing.
+              owner confirms availability and terms directly, and the transfer is completed through
+              Escrow.com or another mutually agreed reputable escrow service.
             </AnswerBox>
 
             <section className="page-block" aria-labelledby="offered">
               <h2 id="offered">What is being offered</h2>
               <p>
                 The offering described on this site is the domain name <strong>Talknowzone.com</strong>{" "}
-                — a .com registration that a buyer can use for a new brand in language learning,
-                education technology or communication. The domain is offered as it is; no product or
-                business is attached to it.
+                — a .com registration for a new brand in AI voice tutoring, language learning,
+                education technology or live voice communities. It is offered as a domain-only asset.
               </p>
               <p>For clarity, the following are not part of the offering:</p>
               <ul>
@@ -130,11 +122,11 @@ export default function AcquisitionPage() {
             </section>
 
             <section className="page-block" aria-labelledby="process">
-              <h2 id="process">How the process usually works</h2>
+              <h2 id="process">How the acquisition works</h2>
               <p>
-                Direct domain purchases tend to follow the same sequence. Every step below is a
-                standard practice, not a commitment by the owner, who will confirm the method they
-                prefer.
+                Transactions are handled securely through Escrow.com or another mutually agreed
+                reputable escrow service. Once payment is verified, the domain is transferred
+                promptly via EPP authorization code.
               </p>
               <ol className="step-list">
                 {steps.map((step) => (

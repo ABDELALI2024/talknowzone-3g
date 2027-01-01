@@ -44,28 +44,26 @@ export function domainNode(): JsonObject {
   return {
     "@type": "Product",
     "@id": SCHEMA_IDS.domain,
-    name: SITE.name,
+    name: "Talknowzone.com Domain Name",
     alternateName: SITE.shortName,
-    description: BRAND.entityDescription,
+    description:
+      "Talknowzone.com is a three-word, 11-character .com domain name (Talk + Now + Zone) offered for sale as a domain-only digital asset. No active company, software or trademark is included.",
     disambiguatingDescription:
-      "A .com domain name offered for acquisition. The offering does not include a company, products, customers, revenue or technology.",
-    category: "Domain name",
+      "A .com domain name offered for acquisition as a domain-only asset. The offering does not include an operating company, software, products, customers, revenue or trademark rights.",
+    category: "Domain Names > Technology & Education",
     url: `${SITE.url}/`,
     brand: ref(SCHEMA_IDS.brand),
     additionalProperty: [
       { "@type": "PropertyValue", name: "Top-level domain", value: ".com" },
       { "@type": "PropertyValue", name: "Name structure", value: "talk + now + zone (11 characters before .com)" },
-      {
-        "@type": "PropertyValue",
-        name: "Status",
-        value: "Offered for acquisition — contact the owner to confirm availability and terms",
-      },
+      { "@type": "PropertyValue", name: "Best-fit categories", value: "AI voice tutors, language learning & EdTech, KidsTech & speech practice, live community & voice rooms" },
       { "@type": "PropertyValue", name: "Acquisition contact", value: SITE.email },
     ],
     offers: {
       "@type": "Offer",
       "@id": SCHEMA_IDS.offer,
       url: `${SITE.url}/acquisition`,
+      availability: "https://schema.org/InStock",
       businessFunction: "http://purl.org/goodrelations/v1#Sell",
       seller: ref(SCHEMA_IDS.owner),
     },
